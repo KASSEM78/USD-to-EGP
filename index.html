@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel='stylesheet' href='https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.css' integrity='sha512-zylce7fP6h4usg536JBTRj2rt7q22Z0qicHSlgSK53Irtfkz37ate3KCQ59du+aXZV6R3yyL2X1LyGKBEUMZaw==' crossorigin='anonymous'/>
+    <title>Document</title>
+</head>
+<body>
+
+
+    <div class="container d-flex justify-content-center align-items-center" style="height: 100vh;">
+        <div class=" col-6 d-flex align-items-center justify-contnet-center flex-column gap-3 rounded border shadow p-3">
+        <h2>USD to EGP converter</h2>
+        <p>Enter the amount</p>
+        <input class="form-control" placeholder="USD to EGP ...." type="number">
+        <p>USD : <span id="USD">----</span></p>
+        <p>EGP : <span id="EGP">----</span></p>
+        <button onclick="calcAmount()" class="btn btn-primary">Convert</button>
+        </div>
+    </div>
+    
+
+
+    <script src="./index.js"></script>
+</body>
+</html>
